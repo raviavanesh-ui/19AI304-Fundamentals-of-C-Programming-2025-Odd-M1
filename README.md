@@ -26,7 +26,26 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int a = 10;
+    float b = 3.14f;
+    char c = 'A';
+    char str[] = "Hello C";
+
+    printf("Integer literal: %d (Size: %lu bytes)\n", a, sizeof(a));
+    printf("Float literal: %.2f (Size: %lu bytes)\n", b, sizeof(b));
+    printf("Character literal: %c (Size: %lu bytes)\n", c, sizeof(c));
+    printf("String literal: %s (Size: %lu bytes)\n", str, sizeof(str));
+
+    return 0;
+}
 # Output:
+Integer literal: 10 (Size: 4 bytes)
+Float literal: 3.14 (Size: 4 bytes)
+Character literal: A (Size: 1 bytes)
+String literal: Hello C (Size: 8 bytes)
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +76,21 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+
+#define PI 3.14159
+
+int main() {
+    const int DAYS = 7;
+
+    printf("Value of PI (macro constant): %f\n", PI);
+    printf("Value of DAYS (constant variable): %d\n", DAYS);
+
+    return 0;
+}
 # Output:
+Value of PI (macro constant): 3.141590
+Value of DAYS (constant variable): 7
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +114,26 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int a = 25;
+    float b = 12.75f;
+    double c = 123.456789;
+    char d = 'Z';
+
+    printf("Integer value: %d\n", a);
+    printf("Float value: %.2f\n", b);
+    printf("Double value: %.6f\n", c);
+    printf("Character value: %c\n", d);
+
+    return 0;
+}
 # Output:
+Integer value: 25
+Float value: 12.75
+Double value: 123.456789
+Character value: Z
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +172,50 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Sum: %d\n", a + b);
+    printf("Difference: %d\n", a - b);
+    printf("Product: %d\n", a * b);
+    printf("Quotient: %d\n", a / b);
+    printf("Remainder: %d\n", a % b);
+
+    printf("\n--- Bitwise Operations ---\n");
+    printf("AND (a & b): %d\n", a & b);
+    printf("OR (a | b): %d\n", a | b);
+    printf("XOR (a ^ b): %d\n", a ^ b);
+    printf("Left shift (a << b): %d\n", a << b);
+    printf("Right shift (a >> b): %d\n", a >> b);
+    printf("NOT a (~a): %d\n", ~a);
+    printf("NOT b (~b): %d\n", ~b);
+
+    return 0;
+}
 # Output:
+Enter two integers: 10 3
+
+--- Arithmetic Operations ---
+Sum: 13
+Difference: 7
+Product: 30
+Quotient: 3
+Remainder: 1
+
+--- Bitwise Operations ---
+AND (a & b): 2
+OR (a | b): 11
+XOR (a ^ b): 9
+Left shift (a << b): 80
+Right shift (a >> b): 1
+NOT a (~a): -11
+NOT b (~b): -4
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +260,26 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    (ch >= '0' && ch <= '9') ? printf("Digit\n") :
+    ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
+        (((ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ||
+          (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u')) ?
+            printf("Vowel\n") : printf("Consonant\n")) :
+        printf("Special Symbol\n");
+
+    return 0;
+}
 # Output:
+Enter a character: e
+Vowel
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
